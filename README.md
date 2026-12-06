@@ -1,8 +1,8 @@
 # news-image-20261206 — THE WORLD TODAY, Sunday 6 December 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261206)
-[![competition](https://img.shields.io/badge/competition-news--image--20261206-green)](https://make.fun/bounty/news-image-20261206)
-[![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/finobug/news-image-20261206-entry/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/finobug/news-image-20261206-entry/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 Entry for the make.fun bounty **[news-image-20261206](https://make.fun/bounty/news-image-20261206)** — *"Sum up 6 December's world news in one image"*.
 
